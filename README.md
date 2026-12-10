@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=9DBB91,6F936B&height=180&section=header&text=Anna%20Júlia&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Design%20Gráfico%20%7C%20Landing%20Pages%20%7C%20Web&descAlignY=60&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=9DBB91,6F936B&height=180&section=header&text=Anna%20Júlia&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Design%20Gráfico%20%7C%20Landing%20Pages%20%7C%20Desenvolvimento-Web&descAlignY=60&descSize=15" width="100%"/>
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 ---
 
-<h3 align="center">🌷 Sobre mim</h3>
+<h3 align="">🐸 Sobre mim</h3>
 
 <p align="center">
 Olá! Sou Anna Júlia, uma criativa apaixonada por design, tecnologia e pelo universo visual.<br/><br/>
