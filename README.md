@@ -67,8 +67,5 @@ Gosto de transformar ideias em experiências digitais bonitas, intuitivas e func
 
 🍄 ──────── 🐸 ──────── 🍄
 
-<sub>Feito com criatividade, carinho e um pouquinho de magia. 🌿</sub>
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6F936B,9DBB91&height=100&section=footer" width="100%"/>
