@@ -14,37 +14,14 @@
 
 ---
 
-<h2 style="color:#71966D;">🐸 Sobre mim</h2>
 
-Olá! Sou Anna Júlia, uma criativa apaixonada por design, tecnologia e pelo universo visual.
-
-Gosto de transformar ideias em experiências digitais bonitas, intuitivas e funcionais. Meu foco está em Design Gráfico, criação de Landing Pages e desenvolvimento web.
-
----
-
-<h2 style="color:#71966D;"> O que eu faço</h2>
-
--  **Design Gráfico e Digital** — criação de materiais visuais e composições criativas.
--  **Landing Pages** — desenvolvimento de páginas bonitas, organizadas e funcionais.
--  **Desenvolvimento Web** — construção de páginas e interfaces digitais.
--  **Design de Interfaces** — atenção à estética e à experiência visual.
-
----
-
-<h2 style="color:#71966D;">Minha trajetória</h2>
-
-- 🎓 **Formação Técnica em TI com Arduino** — IFAC.
-- 💻 **Formação em Desenvolvimento Web** — Web Academy (UFAC).
-
----
-
-<h2 style="color:#71966D;">💻 Tecnologias</h2>
+<h2 style="color:#71966D;">Tecnologias</h2>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,figma,github,vscode&theme=light"/>
 
 ---
 
-<h2>🎨 Ferramentas Adobe</h2>
+<h2>Ferramentas Adobe</h2>
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" width="45" title="Photoshop" alt="Photoshop"/>
