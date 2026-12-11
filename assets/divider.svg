@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="64" viewBox="0 0 640 64">
+<style>
+.hop{animation:x 5s ease-in-out infinite alternate}
+.j{animation:y .55s ease-out infinite alternate}
+.m{animation:sw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom center}
+@keyframes x{from{transform:translateX(120px)}to{transform:translateX(480px)}}
+@keyframes y{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+@keyframes sw{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+</style>
+<line x1="60" y1="50" x2="580" y2="50" stroke="#9DBB91" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
+<text class="m" x="30" y="52" font-size="28">🍄</text>
+<text class="m" x="582" y="52" font-size="28" style="animation-delay:-1.5s">🍄</text>
+<g class="hop"><g class="j"><text x="0" y="46" font-size="28">🐸</text></g></g>
+</svg>
