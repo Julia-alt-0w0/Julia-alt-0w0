@@ -22,16 +22,16 @@ Gosto de transformar ideias em experiências digitais bonitas, intuitivas e func
 
 ---
 
-<h2 style="color:#71966D;">🍃 O que eu faço</h2>
+<h2 style="color:#71966D;"> O que eu faço</h2>
 
-- 🎨 **Design Gráfico e Digital** — criação de materiais visuais e composições criativas.
-- 🌐 **Landing Pages** — desenvolvimento de páginas bonitas, organizadas e funcionais.
-- 💻 **Desenvolvimento Web** — construção de páginas e interfaces digitais.
-- ✨ **Design de Interfaces** — atenção à estética e à experiência visual.
+-  **Design Gráfico e Digital** — criação de materiais visuais e composições criativas.
+-  **Landing Pages** — desenvolvimento de páginas bonitas, organizadas e funcionais.
+-  **Desenvolvimento Web** — construção de páginas e interfaces digitais.
+-  **Design de Interfaces** — atenção à estética e à experiência visual.
 
 ---
 
-<h2 style="color:#71966D;">🌱 Minha trajetória</h2>
+<h2 style="color:#71966D;">Minha trajetória</h2>
 
 - 🎓 **Formação Técnica em TI com Arduino** — IFAC.
 - 💻 **Formação em Desenvolvimento Web** — Web Academy (UFAC).
@@ -55,7 +55,6 @@ Gosto de transformar ideias em experiências digitais bonitas, intuitivas e func
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg" width="45" title="Premiere Pro" alt="Premiere Pro"/>
 </p>
----
 
 <h2 style="color:#71966D;">💌 Entre em contato!</h2>
 
@@ -63,7 +62,6 @@ Gosto de transformar ideias em experiências digitais bonitas, intuitivas e func
 <img src="https://img.shields.io/badge/Meu_Email-B8CFAE?style=for-the-badge&logo=gmail&logoColor=435E43"/>
 </a>
 
----
 
 <div align="center">
 
