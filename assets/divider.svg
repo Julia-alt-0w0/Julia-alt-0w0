@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="64" viewBox="0 0 640 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="90" viewBox="0 0 640 90">
 <style>
-.hop{animation:x 5s ease-in-out infinite alternate}
-.j{animation:y .55s ease-out infinite alternate}
+.f{animation:hop 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.sh{animation:shd 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 .m{animation:sw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom center}
-@keyframes x{from{transform:translateX(120px)}to{transform:translateX(480px)}}
-@keyframes y{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+.t{animation:tw 2s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0) scale(1.1,.9)}50%{transform:translateY(-26px) scale(.95,1.08)}}
+@keyframes shd{0%,100%{transform:scale(1);opacity:.3}50%{transform:scale(.6);opacity:.12}}
 @keyframes sw{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
 </style>
-<line x1="60" y1="50" x2="580" y2="50" stroke="#9DBB91" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
-<text class="m" x="30" y="52" font-size="28">🍄</text>
-<text class="m" x="582" y="52" font-size="28" style="animation-delay:-1.5s">🍄</text>
-<g class="hop"><g class="j"><text x="0" y="46" font-size="28">🐸</text></g></g>
+<line x1="60" y1="68" x2="265" y2="68" stroke="#9DBB91" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
+<line x1="375" y1="68" x2="580" y2="68" stroke="#9DBB91" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
+<text class="m" x="22" y="72" font-size="28">🍄</text>
+<text class="m" x="590" y="72" font-size="28" style="animation-delay:-1.5s">🍄</text>
+<text class="t" x="285" y="40" font-size="14" fill="#9DBB91">✦</text>
+<text class="t" x="345" y="40" font-size="14" fill="#9DBB91" style="animation-delay:-1s">✦</text>
+<ellipse class="sh" cx="320" cy="76" rx="18" ry="4" fill="#435E43"/>
+<g class="f"><text x="320" y="72" font-size="36" text-anchor="middle">🐸</text></g>
 </svg>
